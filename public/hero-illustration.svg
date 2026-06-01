@@ -1,0 +1,24 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#ffffff" />
+  <path d="M280 180C280 146.386 308.386 118 342 118H608C641.614 118 670 146.386 670 180V380C670 413.614 641.614 442 608 442H342C308.386 442 280 413.614 280 380V180Z" fill="#DBEAFE" />
+  <path d="M360 230H590" stroke="#2563EB" strokeWidth="24" strokeLinecap="round" />
+  <path d="M360 310H520" stroke="#2563EB" strokeWidth="24" strokeLinecap="round" />
+  <path d="M360 350H520" stroke="#2563EB" strokeWidth="24" strokeLinecap="round" />
+  <path d="M420 470C420 430.685 451.685 399 491 399H709C748.315 399 780 430.685 780 470V600C780 639.315 748.315 671 709 671H491C451.685 671 420 639.315 420 600V470Z" fill="#F0FDF4" />
+  <path d="M504 516L600 610L684 526" stroke="#059669" strokeWidth="24" strokeLinecap="round" strokeLinejoin="round" />
+  <path d="M900 160C936.568 160 964 187.432 964 224V392C964 428.568 936.568 456 900 456H732C695.432 456 668 428.568 668 392V224C668 187.432 695.432 160 732 160H900Z" fill="#FEF3C7" />
+  <path d="M760 220L860 300L964 220" stroke="#CA8A04" strokeWidth="24" strokeLinecap="round" strokeLinejoin="round" />
+  <path d="M800 312H932" stroke="#CA8A04" strokeWidth="20" strokeLinecap="round" />
+  <path d="M680 560H820" stroke="#93C5FD" strokeWidth="20" strokeLinecap="round" />
+  <path d="M580 190L720 90" stroke="#2563EB" strokeWidth="24" strokeLinecap="round" />
+  <circle cx="160" cy="620" r="80" fill="#DBEAFE" />
+  <circle cx="120" cy="620" r="40" fill="#2563EB" />
+  <circle cx="1040" cy="620" r="78" fill="#FEE2E2" />
+  <circle cx="1064" cy="620" r="40" fill="#F43F5E" />
+  <path d="M930 640H1050" stroke="#FECACA" strokeWidth="16" strokeLinecap="round" />
+  <path d="M430 110H500V170H430V110Z" fill="#93C5FD" />
+  <path d="M470 110H540V170H470V110Z" fill="#BFDBFE" />
+  <path d="M950 440C972.091 440 990 458.067 990 480C990 501.933 972.091 520 950 520C927.909 520 910 501.933 910 480C910 458.067 927.909 440 950 440Z" fill="#FACC15" />
+  <path d="M800 260C826.091 260 848 281.909 848 308C848 334.091 826.091 356 800 356C773.909 356 752 334.091 752 308C752 281.909 773.909 260 800 260Z" fill="#F87171" />
+  <path d="M212 180C232.091 180 248 195.909 248 216C248 236.091 232.091 252 212 252C191.909 252 176 236.091 176 216C176 195.909 191.909 180 212 180Z" fill="#3B82F6" />
+</svg>
